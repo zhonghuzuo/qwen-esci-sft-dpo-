@@ -1,0 +1,11 @@
+# 数据与产物（不入库，README 提供重建命令）
+data/
+*.parquet
+*.json
+LLaMA-Factory/
+checkpoints/
+outputs/
+__pycache__/
+*.pyc
+.DS_Store
+
