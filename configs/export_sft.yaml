@@ -1,0 +1,6 @@
+model_name_or_path: /root/autodl-tmp/models/Qwen2.5-1.5B-Instruct
+adapter_name_or_path: /root/autodl-tmp/output/sft
+template: qwen
+export_dir: /root/autodl-tmp/models/qwen2.5-esci-sft-merged
+export_size: 4
+export_device: cuda
